@@ -1,0 +1,21 @@
+{
+  "name": "taichan-t-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chatbot layanan pelanggan Taichan T — widget hybrid rule-based + AI untuk website.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js",
+    "test": "node tests/intents.test.js && node tests/guardrails.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "chatbot",
+    "taichan",
+    "customer-service",
+    "widget"
+  ]
+}
